@@ -1,7 +1,17 @@
+from flask import Blueprint, request, jsonify
+
+from database import db
+from models import User, OTP
+from utils.security import hash_password
+from utils.otp import generate_otp
+
+auth = Blueprint("auth", __name__)
+
+
 @auth.route("/register", methods=["POST"])
 def register():
 
-    data = request.get_json()
+    data = request.get_json() or {}
 
     username = data.get("username")
     email = data.get("email")

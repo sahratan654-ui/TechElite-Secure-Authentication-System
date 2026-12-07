@@ -1,9 +1,11 @@
-from flask import Blueprint
+
+from flask import Blueprint, render_template
 
 user = Blueprint("user", __name__)
 
-
 @user.route("/dashboard")
 def dashboard():
-
-    return "User Dashboard"
+    return render_template(
+        "dashboard.html",
+        username="TechElite User"
+    )

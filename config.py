@@ -6,7 +6,7 @@ class Config:
     SECRET_KEY = "tech_elite_secret_key"
 
     # MySQL Database
-    SQLALCHEMY_DATABASE_URI = "mysql+pymysql://root:@localhost/techelite_auth"
+    SQLALCHEMY_DATABASE_URI = "mysql+pymysql://techelite_user:TechEliteDB2026X9@127.0.0.1/techelite_auth"
 
     # Disable modification tracking
     SQLALCHEMY_TRACK_MODIFICATIONS = False
